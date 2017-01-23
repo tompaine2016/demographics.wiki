@@ -4,7 +4,7 @@
 > Percent of foreign-born population will rise from ~13.3% in 2014 to 18.8% in 2060, a 41% increase.
 
 | Race | 2014 | 2060 (Projected) | Change |
--------------------------------------------
+| ---- | ---- | ---------------- | ------ |
 | Non-Hispanic White | 62.2% | 43.6% | **-18.6%** |
 | Black | 13.2% | 14.3% | +1.1% |
 | American Indian | 1.2% | 1.3% | +0.1% |
