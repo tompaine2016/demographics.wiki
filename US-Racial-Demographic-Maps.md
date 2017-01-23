@@ -7,3 +7,4 @@
 ![Counties with a White Minority Are Mostly in Sun Belt](https://s-media-cache-ak0.pinimg.com/originals/56/d3/9e/56d39e1cd3c4525bc608ab496aafeeb4.jpg)
 ![America's Racial Kaleidoscope, 2010](https://s29.postimg.org/4crdcpch3/us_map_racial_diversity_1394335.jpg)
 ![Hispanic Population 2011 % of total](http://cdn.static-economist.com/sites/default/files/imagecache/original-size/20150314_SRC001.png)
+![Projected white population change 2010-2030](http://i.imgur.com/IipEAON.jpg)
