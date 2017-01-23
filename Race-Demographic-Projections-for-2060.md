@@ -27,3 +27,5 @@
 * Ashkenazi Jews are not treated as a separate racial group, and therefore are likely included in the Non-Hispanic White category
 
 ![U.S Population Will Become Increasingly Diverse](http://urbanland.uli.org/wp-content/uploads/sites/5/2015/01/diversity_1.jpg)
+
+![Changing race/ethnicity of America's adolescents](https://www.hhs.gov/ash/oah/adolescent-health-topics/images/aa/changing-demographics-3.png?update=1)
