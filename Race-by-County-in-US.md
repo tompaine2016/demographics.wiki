@@ -6,3 +6,4 @@ From 2000 to 2013, 78 counties in 19 states, from California to Kansas to North 
 Overall, 266 of these 2,440 counties are less than half white. However, many are in urban areas that together account for about one-third (31%) of the nation’s population, despite making up just 11% of U.S. counties with a minimum population of 10,000. These counties are concentrated in California, the South and the East Coast, bypassing much of the country’s middle section.
 
 ![Where Minorities Became the Majority Between 2000 and 2013](http://ww4.hdnux.com/photos/35/57/63/7797959/3/920x920.jpg)
+![Counties with a White Minority Are Mostly in Sun Belt](https://s-media-cache-ak0.pinimg.com/originals/56/d3/9e/56d39e1cd3c4525bc608ab496aafeeb4.jpg)
