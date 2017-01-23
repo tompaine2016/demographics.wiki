@@ -1,7 +1,9 @@
 * American Renaissance: https://www.amren.com/news/2015/03/official-census-bureau-projection-for-2060/
+* Archive.is: http://archive.is/seRFz
+
+> The Census Bureau has just released a projection of the American population through 2060, and it makes grim reading. Whites will become a minority in 2042, and by 2060, will be just 43.6 percent of the population. The transition for children under age 18 will be much sooner: They will become a minority in 2020–in just five years–and in 2060 will be just 35 percent of all children in the country. A newborn white baby is already a minority in his age group.
+
 * US Census Bureau, Projections of the Size and Composition of the US Population from 2014 to 2060: http://www.census.gov/content/dam/Census/library/publications/2015/demo/p25-1143.pdf?eml=gd&utm_medium=email&utm_source=govdelivery
-
-
 
 ## Foreign-born vs domestic-born population
 
