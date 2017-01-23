@@ -1,6 +1,6 @@
 ## Maps
 
-![Percent of Hispanic Poplulation in US, 2010](http://www.gridgit.com/postpic/2010/04/2015-united-states-population-by-race_1372348.jpg)
+![Percent of Hispanic Population in US 2010](http://www.gridgit.com/postpic/2010/04/2015-united-states-population-by-race_1372348.jpg)
 
 ![Ancestry with largest population in country, 2000](http://www.gridgit.com/postpic/2010/04/ancestry-of-the-united-states-map_1372350.jpg)
 
