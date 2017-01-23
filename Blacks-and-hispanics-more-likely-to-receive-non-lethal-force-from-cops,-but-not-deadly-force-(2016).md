@@ -1,5 +1,6 @@
 * Business Insider Article: http://www.businessinsider.com/study-finds-no-racial-bias-in-police-shootings-2016-7
 * Archive.is: http://archive.is/CndHT
+
 > While black people are more likely than white people to be touched, handcuffed, thrown against a wall, pushed to the ground, and have weapons pointed at them by the police, the study found no evidence of racial bias in situations where police fire their guns at civilians.
 Study: AN EMPIRICAL ANALYSIS OF RACIAL DIFFERENCES IN POLICE USE OF FORCE by Roland G. Fryer, Jr http://www.nber.org/papers/w22399.pdf
 > This paper explores racial differences in police use of force. On non-lethal uses of force, blacks
