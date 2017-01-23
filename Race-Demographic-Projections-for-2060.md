@@ -13,7 +13,7 @@
 
 | Race | 2014 | 2060 (Projected) | Change |
 | ---- | ---- | ---------------- | ------ |
-| Non-Hispanic White | 62.2% | 43.6% | **-18.6%** |
+| Non-Hispanic White * | 62.2% | 43.6% | **-18.6%** |
 | Black | 13.2% | 14.3% | +1.1% |
 | American Indian | 1.2% | 1.3% | +0.1% |
 | Asian | 5.4% | 9.3% | +3.9% |
@@ -23,3 +23,5 @@
 | Race | 2014 | 2060 (Projected) | Change |
 | ---- | ---- | ---------------- | ------ |
 | Two or more | 2.5% | 6.2% | +3.7% |
+
+* Ashkenazi Jews are not treated as a separate racial group, and therefore are likely included in the Non-Hispanic White category
