@@ -5,3 +5,4 @@
 ![Black Population, 2010](https://s23.postimg.org/xydojev7f/african_american_population_united_states_map_20.png)
 ![Percent of Infants Under Age 1 who are Non-White](https://s27.postimg.org/fbrwngr0j/demographic_maps_by_race_1372360.jpg)
 ![Counties with a White Minority Are Mostly in Sun Belt](https://s-media-cache-ak0.pinimg.com/originals/56/d3/9e/56d39e1cd3c4525bc608ab496aafeeb4.jpg)
+![America's Racial Kaleidoscope, 2010](https://s29.postimg.org/4crdcpch3/us_map_racial_diversity_1394335.jpg)
