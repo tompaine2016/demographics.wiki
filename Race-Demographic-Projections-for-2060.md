@@ -17,8 +17,6 @@
 | Asian | 5.4% | 9.3% | +3.9% |
 | Hispanic | 17.4% | 28.6% | **+11.2%** |
 | Black + Hispanic | 30.6% | 42.9% | **+12.3%** |
- 
-## Projected Changes for Demographics of People with Two or More Races
 
 | Race | 2014 | 2060 (Projected) | Change |
 | ---- | ---- | ---------------- | ------ |
