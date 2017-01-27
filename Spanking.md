@@ -71,3 +71,11 @@ _Projection based on a decay of 4.8% per decade, sampled from 1960 to 2010._
 > Overall, **57% of mothers** and **40% of fathers** engaged in spanking when **children were age 3**, and **52% of mothers** and 3**3% of fathers** engaged in spanking at **age 5**. 
 
 > Spanking remains a typical rearing experience for American children.
+
+## Hitting in Texas
+
+* The Demographics of Corporal Punishment in Texasby Stephanie Phillips, B.S., M.Ed. https://digital.library.unt.edu/ark:/67531/metadc115140/m2/1/high_res_d/dissertation.pdf
+
+![States practicing corporal punishment](https://s28.postimg.org/ys3kaam99/corp.png)
+![Districts that permit corporal punishment vs those that do not](https://s28.postimg.org/wm99fsist/txdistricts.png)
+![Texas Corporal Punishment Policies](https://s28.postimg.org/g9umcbf3h/txpolicies.png)
