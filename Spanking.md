@@ -48,5 +48,5 @@ spank children in school; in other words, 77 percent of Americans disapprove of 
 Surveys (GSS), by 1986 84 percent of American adults agreed that children sometimes need a “good hard spanking.” In the latest GSS completed in 2004, the percentage had dropped to 71.3 percent of surveyed
 Americans as agreeing or strongly agreeing with that 15 statement.
 
-![Projected Approval of Spanking](https://s24.postimg.org/5a2kfofap/spanking1.png)
-![Percent Approval of Spanking](https://s24.postimg.org/gxwma84fl/spanking2.png)
+![Projected Approval of Spanking](https://s24.postimg.org/7emxgrgxh/spanking1.png)
+![Percent Approval of Spanking](https://s24.postimg.org/hnfeml4z9/spanking2.png)
