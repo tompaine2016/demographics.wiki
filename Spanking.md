@@ -63,4 +63,11 @@ _Projection based on a decay of 4.8% per decade, sampled from 1960 to 2010._
 
 > There are big regional differences in spanking. **Among Southerners, 62 percent of parents spank their kids**; that drops to **41 percent in the rest of the country**. Similarly, **73 percent of Southerners approve of spanking children**, compared to **60 percent elsewhere**.
 
+## Spanking Study (2013)
 
+* Spanking and Child Development Across the First Decade of Life by Michael J. MacKenzie, Eric Nicklas, Jane Waldfogel, Jeanne Brooks-Gunn http://pediatrics.aappublications.org/content/early/2013/10/16/peds.2013-1227
+* http://pediatrics.aappublications.org/content/pediatrics/early/2013/10/16/peds.2013-1227.full.pdf
+
+> Overall, **57% of mothers** and **40% of fathers** engaged in spanking when **children were age 3**, and **52% of mothers** and 3**3% of fathers** engaged in spanking at **age 5**. 
+
+> Spanking remains a typical rearing experience for American children.
