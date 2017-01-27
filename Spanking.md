@@ -17,7 +17,7 @@
 
 > There’s some overlap here, obviously. There are a lot of Republicans in the South, for example, so saying the South favors spanking and Republicans favor spanking is somewhat redundant. But all of the differences in these charts hold, even when controlling for the variables in the other charts. That is, put each of these variables into a regression, and it shows that the differences are real — the South, for example, isn’t more pro-spanking than the Northeast simply because there are more Republicans in the South.
 
-## Gershoff Report
+## Gershoff Report, 2008
 
 * Report on Physical Punishment in the United States: What Research Tells Us About Its Effects on Children by Elizabeth T. Gershoff, PhD. (2008) http://www.phoenixchildrens.org/sites/default/files/PDFs/principles_and_practices-of_effective_discipline.pdf
 
@@ -41,6 +41,12 @@ population of students. The Office for Civil Rights also reports that **African 
 
 > In a 2005 poll, only 23 percent of adult respondents believed that teachers should be permitted to
 spank children in school; in other words, 77 percent of Americans disapprove of school physical punishment.
+
+## Gershoff Report, 2011
+
+* Longitudinal Links Between Spanking and Children’s Externalizing Behaviors in a National Sample of White, Black, Hispanic, and Asian American Families by Elizabeth T. Gershoff, Jennifer E. Lansford, Holly R. Sexton, Pamela Davis-Keanand, and Arnold J. Sameroff http://onlinelibrary.wiley.com/doi/10.1111/j.1467-8624.2011.01732.x/abstract
+
+> The majority of mothers in the ECLS–K sample (80%) reported at the kindergarten wave that they had used spanking at some point with their children, with some variation by race/ethnic group: **89% of Blacks**, **79% of Whites**, **80% of Hispanics**, and **73% of Asians** reported that they had ever spanked their child.
 
 ### Trends
 
