@@ -1,3 +1,5 @@
+## Charts - Univ. Chicago General Social Survey Data
+
 * http://fivethirtyeight.com/datalab/americans-opinions-on-spanking-vary-by-party-race-region-and-religion/
 
 ![Spanking Has Become Less Popular Over Time](https://espnfivethirtyeight.files.wordpress.com/2014/09/enten-datalab-spanking-1.png?quality=90&strip=all&w=1150)
@@ -15,3 +17,36 @@
 
 > There’s some overlap here, obviously. There are a lot of Republicans in the South, for example, so saying the South favors spanking and Republicans favor spanking is somewhat redundant. But all of the differences in these charts hold, even when controlling for the variables in the other charts. That is, put each of these variables into a regression, and it shows that the differences are real — the South, for example, isn’t more pro-spanking than the Northeast simply because there are more Republicans in the South.
 
+## Gershoff Report
+
+* Report on Physical Punishment in the United States: What Research Tells Us About Its Effects on Children by Elizabeth T. Gershoff, PhD. (2008) http://www.phoenixchildrens.org/sites/default/files/PDFs/principles_and_practices-of_effective_discipline.pdf
+
+### Hitting by Parents
+
+> Several recent studies reveal that the majority of parents in the United States continue to physically
+punish their children. Nearly **two-thirds of parents of very young children** (1- and 2-year-olds) reported using physical punishment. By the time children reach **5 grade, 80 percent have been physically punished**. By **high school, 85 percent** of adolescents report that they have been physically punished, with **51 percent reporting that they have been hit with a belt or similar object**.
+
+### Hitting by School Employees
+
+> Prevalence rates in the states that allow physical punishment average **less than 1 percent of all students**
+but there is variability among the states. **Mississippi has by far the highest rate at 9.1 percent of all**
+**schoolchildren** (45,197 students), which means that 1 in 11 of all K-12 students in Mississippi
+experienced physical punishment in the 2002-2003 year.
+
+> **Texas** reported the largest absolute number of students who were subject to physical punishment at
+57,817, but this large number constitutes a **prevalence rate of only 1.4 percent** because Texas has a large
+population of students. The Office for Civil Rights also reports that **African American students were 2.5**
+**times more likely than White students and 6.5 times more likely than Hispanic students to receive**
+**physical punishment**; **boys were 3.4 times more likely than girls** to receive physical punishment.
+
+> In a 2005 poll, only 23 percent of adult respondents believed that teachers should be permitted to
+spank children in school; in other words, 77 percent of Americans disapprove of school physical punishment.
+
+### Trends
+
+> In the 1960s, 94 percent of adults were in favor of physical punishment. According to the General Social
+Surveys (GSS), by 1986 84 percent of American adults agreed that children sometimes need a “good hard spanking.” In the latest GSS completed in 2004, the percentage had dropped to 71.3 percent of surveyed
+Americans as agreeing or strongly agreeing with that 15 statement.
+
+![Projected Approval of Spanking](https://s24.postimg.org/5a2kfofap/spanking1.png)
+![Percent Approval of Spanking](https://s24.postimg.org/gxwma84fl/spanking2.png)
