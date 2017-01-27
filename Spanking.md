@@ -50,3 +50,17 @@ Americans as agreeing or strongly agreeing with that 15 statement.
 
 ![Projected Approval of Spanking](https://s24.postimg.org/7emxgrgxh/spanking1.png)
 ![Percent Approval of Spanking](https://s24.postimg.org/hnfeml4z9/spanking2.png)
+_Projection based on a decay of 4.8% per decade, sampled from 1960 to 2010._
+
+## ABCNews Poll (2014)
+
+* http://abcnews.go.com/US/story?id=90406
+* http://themedicalblog.net/2014/09/18/poll-most-approve-of-spanking-kids/
+
+> **Sixty-five percent of Americans approve of spanking children**, a rate that has been **steady since 1990**. But just 26 percent say grade-school teachers should be allowed to **spank kids at school; 72 percent say it shouldn't be permitted**, including eight in 10 parents of grade-schoolers. Indeed, even among adults who spank their own child, 67 percent say grade-school teachers should not be permitted to spank children at school.
+
+> Among parents with minor children at home, **50 percent report that they sometimes spank their child**, while **45 percent do not**. That's **about the same as it was in a Gallup poll a decade ago**.
+
+> There are big regional differences in spanking. **Among Southerners, 62 percent of parents spank their kids**; that drops to **41 percent in the rest of the country**. Similarly, **73 percent of Southerners approve of spanking children**, compared to **60 percent elsewhere**.
+
+
